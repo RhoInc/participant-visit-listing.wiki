@@ -1,6 +1,7 @@
-The `participantVisitListing` is a function that accepts CSS selector and a configuration object and returns the listing itself, a Webcharts table object; an ordinal and linear chart, Webcharts chart objects; the controls, a Webcharts controls object; and the `init` method that accepts a data array and initializes the renderer.
+The `participantVisitListing` is a function that accepts a CSS selector and a configuration object and returns the listing itself, a Webcharts table object; an ordinal and linear chart, Webcharts chart objects; the controls, a Webcharts controls object; and the `init` method that accepts a data array and initializes the renderer.
 
-### `participantVisitListing(element = 'body', settings = {})`
+#### `participantVisitListing(element = 'body', settings = {})`
+
 `function`
 
 a factory to create an instance of the `participantVisitListing`
