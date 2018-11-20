@@ -12,16 +12,16 @@ required and optional variables:
 |**id_col**|subjectnameoridentifier|string|participant ID|**Y**|
 |**id_status_col**|subject_status|string|participant status|**Y**|
 |**visit_col**|visit_name|string|visit|**Y**|
-|**visit_order_col**|visit_number|string|sort order of visit|**N**|
+|**visit_order_col**|visit_number|string|sort order of visit|** **|
 |**visit_date_col**|visit_date|string|date of visit|**Y**|
 |**visit_day_col**|visit_day|string|study day of visit|**Y**|
 |**visit_status_col**|visit_status|string|status of visit|**Y**|
-|**visit_status_order_col**|visit_status_order|string|sort order of visit status|**N**|
-|**visit_text_col**|visit_text|string|text to be printed in listing cells|**N**|
-|**visit_text_color_col**|visit_text_color|string|desired color of visit status|**N**|
-|**visit_status_description_col**|visit_status_description|string|a more detailed description of the visit status|**N**|
-|**visit_status_exclusion_col**|plot_exclude|string|identifies visit statuses to exclude from visit status legend|**N**|
-|**filter_cols[0]**|subset1|array|Analysis Subset 1|****|
-|**filter_cols[1]**|subset2|array|Analysis Subset 2|****|
-|**filter_cols[2]**|subset3|array|Analysis Subset 3|****|
-|**filter_cols[3]**|overdue2|array|>1 Overdue Visits|****|
+|**visit_status_order_col**|visit_status_order|string|sort order of visit status|** **|
+|**visit_text_col**|visit_text|string|text to be printed in listing cells|** **|
+|**visit_text_color_col**|visit_text_color|string|desired color of visit status|** **|
+|**visit_status_description_col**|visit_status_description|string|a more detailed description of the visit status|** **|
+|**visit_status_exclusion_col**|plot_exclude|string|identifies visit statuses to exclude from visit status legend|** **|
+|**filter_cols[0]**|subset1|array|Analysis Subset 1|** **|
+|**filter_cols[1]**|subset2|array|Analysis Subset 2|** **|
+|**filter_cols[2]**|subset3|array|Analysis Subset 3|** **|
+|**filter_cols[3]**|overdue2|array|>1 Overdue Visits|** **|
