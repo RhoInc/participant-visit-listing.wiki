@@ -21,7 +21,7 @@ required and optional variables:
 |**visit_text_color_col**|visit_text_color|string|desired color of visit status|**N**|
 |**visit_status_description_col**|visit_status_description|string|a more detailed description of the visit status|**N**|
 |**visit_status_exclusion_col**|plot_exclude|string|identifies visit statuses to exclude from visit status legend|**N**|
-|**filter_cols[0]**|subset1|array|Analysis Subset 1|**N**|
-|**filter_cols[1]**|subset2|array|Analysis Subset 2|**N**|
-|**filter_cols[2]**|subset3|array|Analysis Subset 3|**N**|
-|**filter_cols[3]**|overdue2|array|>1 Overdue Visits|**N**|
+|**filter_cols[0]**|subset1|array|Analysis Subset 1|****|
+|**filter_cols[1]**|subset2|array|Analysis Subset 2|****|
+|**filter_cols[2]**|subset3|array|Analysis Subset 3|****|
+|**filter_cols[3]**|overdue2|array|>1 Overdue Visits|****|
