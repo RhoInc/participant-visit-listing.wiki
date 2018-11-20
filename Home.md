@@ -43,7 +43,7 @@ And in Node:
 var participantVisitListing = require("participant-visit-listing");
 ```
 
-More information is available in the project's [wiki](https://github.com/RhoInc/participant-visit-listing/wiki):
+More information is available in the project's [wiki](https://github.com/RhoInc/participant-visit-listing/wiki).
 
 ## Links
 * [Interactive Example](https://rhoinc.github.io/participant-visit-listing/test-page/)
