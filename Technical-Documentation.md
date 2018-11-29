@@ -1,43 +1,47 @@
 # User Requirements
 
+## Regression Tests
 
-# Regression Tests
-**Maximize**
-- Confirm that each chart can be minimized or maximized, or split half-screen  
-
-**Tabs and Charts**
-- Confirm the settings form in CAT should load controls for each setting
-- Confirm each chart can be minimized or maximized, or split half-screen
-- Confirm that both charts appear on the charts tab
-- Confirm Unscheduled/early termination visits do not appear in the listing or in the Schedule of Events by Visit chart 
-- Confirm Unscheduled/early termination vists appear in the Schedule of Events by Study Day chart
-- Confirm Unscheduled visits are annotated in the Schedule of Events by Study Day chart with the first character of the visit value, e.g. U for Unscheduled Visit or E for Early Termination
-- Confirm Visit values are rotated by 45° in the Schedule of Events by Visit chart both at the top of the chart and at the bottom
-- Confirm a chart with participant on the y-axis and study day on the x-axis appears in the Charts tab on the right
-- Confirm the chart presents unscheduled visits in addition to scheduled visits
-- Confirm unscheduled visits are annotated with a single character
-- Confirm expected visits are hollow, i.e. they have no fill
-- Expected (future) and overdue visits, e.g. visits with a status of Expected or Overdue, appear in charts as a hollow mark, i.e. one without any filling. A donut if you will
-- Confirm Ordinal chart should have rectangles instead of circles for each visit and participant intersection
-- Confirm Expected and overdue visits should be represented by a white circle in the middle of the rectangle
+**Legend**
+- Confirm a legend appears in the top left labeled _Visit Status_ with one legend item per visit status.
+- Confirm visit statuses flagged in the [data](https://github.com/RhoInc/viz-library/blob/master/data/dataCleaning/visits/dmv_Visits.csv) by the `plot_exclude` column do not appear in the visit status legend.
+- Confirm the visit status legend info icons (&#9432;) have tooltips that match the contents of the `visit_status_description` column in the [data](https://github.com/RhoInc/viz-library/blob/master/data/dataCleaning/visits/dmv_Visits.csv).
 
 **Filters**
-- Confirm that Analysis Subset 2 subsets the set of visits presented in the listing and charts  
-- Confirm the chart reacts as expected when filters change
-- Confirm the participant status dropdown should allow zero or more selections
+- Confirm the controls section contains _Site_, _Participant Status_, _Analysis Subset 1_, _Analysis Subset 2_, _Analysis Subset 3_, and _>1 Overdue Visits_ filters.
+- Confirm the _Participant Status_ dropdown allows zero or more selections.
+- Confirm the _Analysis Subset 2_ subsets the set of visits presented in the listing and charts.
+- Confirm the listing and charts react as expected when filters change.
 
-**Hover and Legend**
-- Confirm the visit status legend info icons (ⓘ) have tooltips that match the contents of the visit_status_description column in the [data](https://github.com/RhoInc/viz-library/blob/master/data/dataCleaning/visits/dmv_Visits.csv)
-- Confirm Visit Statuses flagged by the plot_exclude column do not appear in the visit status legend
-- Confirm Visit dates appear in all visit cell tooltips in the listing and in all visit mark tooltips in the charts
-- Confirm Visit columns in the listing sort by visit date
+**Tabs**
+- Confirm the listing displays initially.
+- Confirm the listing tab is highlighted initially.
+- Confirm that clicking the _Charts_ tab hides the listing, displays the charts, removes the _Listing_ tab highlighting, and highlights the _Charts_ tab.
 
 **Listing**
-- Confirm the listing should by default display as a heat map without text
-- Confirm the listing should have a checkbox in the upper left of the listing with label Display cell text
-- Confirm checking the Display cell text checkbox in the upper left of the listing should set the cell backgrounds to white and gray striping and display the text
-- Confirm Un-checking the Display cell text checkbox in the upper left of the listing should set the cell backgrounds to the color of the associated visit status
+- Confirm the listing displays as a heat map without text by default.
+- Confirm the listing has a checkbox in the upper left labeled _Display cell text_.
+- Confirm the non-visit columns sort alphanumerically.
+- Confirm the visit columns sort by chronologically, i.e. by visit date.
+- Confirm a `div` appears to the right of _Display cell text_ containing the text of the clicked column, an arrow indiciating sort direction, and an _X_.
+- Confirm clicking the `div` removes that column from the sort order.
+- Confirm hovering over visit column headers reveals a breakdown of visit status for that visit.
+- Confirm hovering over any table body row displays a black border underneath that row.
+- Confirm hovering over a participant ID cell reveals a breakdown of visit status for that participant ID.
+- Confirm _each and every_ visit cell tooltip contains participant ID, visit, visit date, and visit status.
+- Confirm checking the _Display cell text_ checkbox reveals the text in each cell and changes the row backgrounds to white and gray striping.
+- Confirm unchecking the _Display cell text_ checkbox hides the text in each cell and sets the cell backgrounds to the color of the associated visit status.
+- Confirm one or more export buttons appear at the bottom of the chart: _CSV_; _XLSX_ if one of the _xlsx_ or _xlsx-style_ libraries is loaded; and _PDF_ if the _jspdf_ and _jspdf-autotable_ libraries are loaded.
+- Confirm upon clicking an export button a file of the selected format downloads and contains a table with the same structure as the listing.
 
-**Export**
-- Confirm A PDF button appears between the XLSX and CSV buttons in the listing view. It only appears if the jsPDF library is loaded
-- Confirm upon clicking the button a download is initiated that produces a .pdf of the same structure as the listing. Currently the .pdf does not support cell formatting
+** Charts**
+- Confirm the settings form in CAT should load controls for each setting.
+- Confirm a chart with participant on the y-axis and visit on the x-axis appears in the Charts tab on the left.
+- Confirm a chart with participant on the y-axis and study day on the x-axis appears in the Charts tab on the right
+- Confirm that each chart can be minimized, split half-screen, or maximized via the buttons in the top right of each chart.
+- Confirm completed/missed visits do not have a white circle in their center, i.e. are solid.
+- Confirm future/expected/overdue visits have a white circle in their center.
+- Confirm visit values are rotated by 45° in the _Schedule of Events by Visit_ chart both at the top of the chart and at the bottom.
+- Confirm _Schedule of Events by Visit_ chart contains rectangles instead of circles for each visit and participant intersection.
+- Confirm unscheduled/early termination visits appear only in the _Schedule of Events by Study Day_ chart.
+- Confirm unscheduled/early termination visits are annotated in the _Schedule of Events by Study Day_ chart with the first character of the visit value, e.g. _U_ for _Unscheduled Visit_ or _E_ for _Early Termination Visit_.
