@@ -6,6 +6,7 @@
 - Confirm a legend appears in the top left labeled _Visit Status_ with one legend item per visit status.
 - Confirm visit statuses flagged in the [data](https://github.com/RhoInc/viz-library/blob/master/data/dataCleaning/visits/dmv_Visits.csv) by the `plot_exclude` column do not appear in the visit status legend.
 - Confirm the visit status legend info icons (&#9432;) have tooltips that match the contents of the `visit_status_description` column in the [data](https://github.com/RhoInc/viz-library/blob/master/data/dataCleaning/visits/dmv_Visits.csv).
+- The info icon tooltips of expected/overdue visit statuses in the Visit Status legend should describe the visual appearance of expected/overdue visits in the charts
 
 **Filters**
 - Confirm the controls section contains _Site_, _Participant Status_, _Analysis Subset 1_, _Analysis Subset 2_, _Analysis Subset 3_, and _>1 Overdue Visits_ filters.
@@ -17,9 +18,13 @@
 - Confirm the listing displays initially.
 - Confirm the listing tab is highlighted initially.
 - Confirm that clicking the _Charts_ tab hides the listing, displays the charts, removes the _Listing_ tab highlighting, and highlights the _Charts_ tab.
+- Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs
+- Confirm the three animated balls should disappear as soon as the view is updated
 
 **Listing**
 - Confirm the listing displays as a heat map without text by default.
+- Confirm when loading the listing, three animated balls appear to the left of the Listing tab
+- Confirm when loading the charts, three animated balls appear to the right of the Charts tab
 - Confirm the listing has a checkbox in the upper left labeled _Display cell text_.
 - Confirm the non-visit columns sort alphanumerically.
 - Confirm the visit columns sort by chronologically, i.e. by visit date.
