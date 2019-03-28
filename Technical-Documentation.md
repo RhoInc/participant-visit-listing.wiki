@@ -8,7 +8,7 @@
 - Confirm the visit status legend info icons (&#9432;) have tooltips that match the contents of the `visit_status_description` column in the [data](https://github.com/RhoInc/viz-library/blob/master/data/dataCleaning/visits/dmv_Visits.csv).
 - The info icon tooltips of expected/overdue visit statuses in the Visit Status legend should describe the visual appearance of expected/overdue visits in the charts
 - Verify # of participants appears in the same place in both Charts and Listing. It should be in the right corner below the filter drop downs and above the charts/listing.
-- # of participants appears in the same place in both Charts and Listing. It should be in the right corner below the filter drop downs and above the charts/listing
+- The number of participants appears in the same place in both Charts and Listing. It should be in the right corner below the filter drop downs and above the charts/listing
 
 **Filters**
 - Confirm the controls section contains _Site_, _Participant Status_, _Analysis Subset 1_, _Analysis Subset 2_, _Analysis Subset 3_, and _>1 Overdue Visits_ filters.
