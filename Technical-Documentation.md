@@ -21,17 +21,13 @@
 - Specify a nonexistent filter variable in the Custom Filter Variables field. No filter representing that variable should appear and the webpage should render as expected.
 
 **Tabs**
-- Confirm the listing displays initially.
-- Confirm the listing tab is highlighted initially.
 - Confirm that clicking the _Charts_ tab hides the listing, displays the charts, removes the _Listing_ tab highlighting, and highlights the _Charts_ tab.
 - Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs
 - Confirm the three animated balls should disappear as soon as the view is updated
 
 **Listing**
-- Confirm the listing displays as a heat map without text by default.
-- Confirm when loading the listing, three animated balls appear to the left of the Listing tab
-- Confirm when loading the charts, three animated balls appear to the right of the Charts tab
-- Confirm the listing has a checkbox in the upper left labeled _Display cell text_.
+- Confirm when loading the listing, three animated balls appear underneath of the Listing tab
+- Confirm when loading the charts, three animated balls appear underneath of the Charts tab
 - Confirm the non-visit columns sort alphanumerically.
 - Confirm the visit columns sort by chronologically, i.e. by visit date.
 - Confirm a `div` appears to the right of _Display cell text_ containing the text of the clicked column, an arrow indiciating sort direction, and an _X_.
