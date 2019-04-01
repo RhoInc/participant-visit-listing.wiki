@@ -35,8 +35,6 @@
 - Confirm hovering over any table body row displays a black border underneath that row.
 - Confirm hovering over a participant ID cell reveals a breakdown of visit status for that participant ID.
 - Confirm _each and every_ visit cell tooltip contains participant ID, visit, visit date, and visit status.
-- Confirm checking the _Display cell text_ checkbox reveals the text in each cell and changes the row backgrounds to white and gray striping.
-- Confirm unchecking the _Display cell text_ checkbox hides the text in each cell and sets the cell backgrounds to the color of the associated visit status.
 - Confirm one or more export buttons appear at the bottom of the chart: _CSV_; _XLSX_ if one of the _xlsx_ or _xlsx-style_ libraries is loaded; and _PDF_ if the _jspdf_ and _jspdf-autotable_ libraries are loaded (PDF is still experimental, ignore this for now, per Spencer).
 - Confirm upon clicking an export button a file of the selected format downloads and contains a table with the same structure as the listing.
 - Verify the heat map feature in listing has been removed and only display text
