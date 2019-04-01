@@ -10,7 +10,7 @@
 - Verify # of participants appears in the same place in both Charts and Listing. It should be in the right corner below the filter drop downs and above the charts/listing.
 
 **Filters**
-- Confirm the controls section contains _Site_, _Participant Status_, _Analysis Subset 1_, _Analysis Subset 2_, _Analysis Subset 3_, and _>1 Overdue Visits_ filters.
+- Confirm the controls section contains _Site_, _Participant Status_, _Analysis Subset 1_, _Analysis Subset 2_, _Analysis Subset 3_, and # of Overdue Visits_ filters.
 - Confirm the _Participant Status_ dropdown allows zero or more selections.
 - Confirm the _Analysis Subset 2_ subsets the set of visits presented in the listing and charts.
 - Confirm the listing and charts react as expected when filters change.
