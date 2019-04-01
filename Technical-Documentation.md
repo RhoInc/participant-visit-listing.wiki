@@ -28,8 +28,7 @@
 **Listing**
 - Confirm when loading the listing, three animated balls appear underneath of the Listing tab
 - Confirm when loading the charts, three animated balls appear underneath of the Charts tab
-- Confirm the non-visit columns sort alphanumerically.
-- Confirm the visit columns sort by chronologically, i.e. by visit date.
+- Confirm the Site, ID and Status columns sort alphabetically and the remaining columns sort chronologically
 - Confirm a `div` appears to the right of _Display cell text_ containing the text of the clicked column, an arrow indiciating sort direction, and an _X_.
 - Confirm clicking the `div` removes that column from the sort order.
 - Confirm hovering over visit column headers reveals a breakdown of visit status for that visit.
