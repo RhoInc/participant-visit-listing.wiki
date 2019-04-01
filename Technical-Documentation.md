@@ -41,16 +41,13 @@
 
 ** Charts**
 - Confirm the settings form in CAT should load controls for each setting.
-- Confirm a chart with participant on the y-axis and visit on the x-axis appears in the Charts tab on the left.
-- Confirm a chart with participant on the y-axis and study day on the x-axis appears in the Charts tab on the right
-- Confirm that each chart can be minimized, split half-screen, or maximized via the buttons in the top right of each chart.
+- Confirm a chart with participant on the y-axis and visit on the x-axis appears in the Visit Chart tab
+- Confirm a chart with participant on the y-axis and study day on the x-axis appears in the Study Day Charts tab
 - Confirm completed/missed visits do not have a white circle in their center, i.e. are solid.
-- Confirm future/expected/overdue visits have a white circle in their center.
-- Confirm visit values are rotated by 45° in the _Schedule of Events by Visit_ chart both at the top of the chart and at the bottom.
-- Confirm _Schedule of Events by Visit_ chart contains rectangles instead of circles for each visit and participant intersection.
-- Confirm unscheduled/early termination visits appear only in the _Schedule of Events by Study Day_ chart.
-- Confirm unscheduled/early termination visits are annotated in the _Schedule of Events by Study Day_ chart with the first character of the visit value, e.g. _U_ for _Unscheduled Visit_ or _E_ for _Early Termination Visit_.
-- Confirm Charts should be rendered on separate tabs when chart_layout = 'tabbed'.
-(When the layout is tabbed, you'll also need to make sure "active_tab" setting is set to 'Visit Chart' or 'Study Day Chart')
-- Confirm Charts should be rendered on the same tab when chart_layout = 'side-by-side'.
-(When the layout is side-by-side, you'll also need to make sure "active_tab" setting is set to 'Charts' or 'Listing')
+- Confirm expected/overdue visits have a white circle in their center.
+- Confirm visit values are rotated by 45° in the Schedule of Events by Visit chart both at the top of the chart and at the bottom.
+- Verify the Visit Chart presents a color-coded grid with visit on the x-axis and participant on the y-axis
+- Confirm unscheduled/early termination visits appear only in the Schedule of Events by Study Day chart.
+- Confirm unscheduled/early termination visits are annotated in the Schedule of Events by Study Day chart with the   first character of the visit value, e.g. U for Unscheduled Visit or E for Early Termination Visit.
+- Confirm Charts should be rendered on separate tabs when chart_layout = 'tabbed'. (When the layout is tabbed, you'll also need to make sure "active_tab" setting is set to 'Visit Chart' or 'Study Day Chart')
+- Confirm Charts should be rendered on the same tab when chart_layout = 'side-by-side'. (When the layout is side-by-side, you'll also need to make sure "active_tab" setting is set to 'Charts' or 'Listing')
