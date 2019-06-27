@@ -19,15 +19,20 @@
 - Verify The # of Overdue Visits dropdown is present, and appears before the Analysis Subsetter filters
 - Confirm that the minimum option for # of Overdue Visits dropdown is 0. It can have more but at least 0 must be present.
 - Specify a nonexistent filter variable in the Custom Filter Variables field. No filter representing that variable should appear and the webpage should render as expected.
+ - Confirm when changing filters, if there is any loading time, the mouse cursor changes to the hourglass wait icon.
 
 **Tabs**
 - Confirm that clicking the _Charts_ tab hides the listing, displays the charts, removes the _Listing_ tab highlighting, and highlights the _Charts_ tab.
-- Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs
+- Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs, and the mouse cursor changes to the hourglass wait icon.
 - Confirm the three animated balls should disappear as soon as the view is updated
+
 
 **Listing**
 - Confirm when loading the listing, three animated balls appear underneath of the Listing tab
 - Confirm when loading the charts, three animated balls appear underneath of the Charts tab
+- Confirm that a checkbox labeled "Display visit dates" displays in the top left of the listing container.
+- Confirm that when Display visit dates is unchecked, any past visits shown in the listing display the visit status. (Completed, Missed, etc.) and any future visits display the visit date.
+- Confirm that when Display visit dates is checked, all visits display the visit date.
 - Confirm the Site, ID and Status columns sort alphabetically and the remaining columns sort chronologically
 - Confirm a div appears above the table containing the text of the clicked column, an arrow indicating sort direction,    and an X.
 - Confirm clicking the `div` removes that column from the sort order.
@@ -37,11 +42,14 @@
 - Confirm _each and every_ visit cell tooltip contains participant ID, visit, visit date, and visit status.
 - Confirm one or more export buttons appear at the bottom of the chart: _CSV_; _XLSX_ if one of the _xlsx_ or _xlsx-style_ libraries is loaded; and _PDF_ if the _jspdf_ and _jspdf-autotable_ libraries are loaded (PDF is still experimental, ignore this for now, per Spencer).
 - Confirm upon clicking an export button a file of the selected format downloads and contains a table with the same structure as the listing.
+- Confirm that a scrollbar appears above the listing (might have to zoom in), and that scrolling the top scrollbar scrolls the bottom scrollbar and vice versa.
 - Verify the heat map feature in listing has been removed and only display text
 
 ** Charts**
 - Confirm the settings form in CAT should load controls for each setting.
 - Confirm a chart with participant on the y-axis and visit on the x-axis appears in the Visit Chart tab
+- Confirm that in the Visit Chart tab, you can set abbreviate_visits to true, and the x-axis labels show abbreviated display values. All tooltips should show the full visit name when you hover over the abbreviated labels or any cell in the chart.
+- Confirm that setting abbreviate_visits to false changes the x-axis labels to again show the full visit name.
 - Confirm a chart with participant on the y-axis and study day on the x-axis appears in the Study Day Charts tab
 - Confirm completed/missed visits do not have a white circle in their center, i.e. are solid.
 - Confirm expected/overdue visits have a white circle in their center.
@@ -49,5 +57,15 @@
 - Verify the Visit Chart presents a color-coded grid with visit on the x-axis and participant on the y-axis
 - Confirm unscheduled/early termination visits appear only in the Schedule of Events by Study Day chart.
 - Confirm unscheduled/early termination visits are annotated in the Schedule of Events by Study Day chart with the   first character of the visit value, e.g. U for Unscheduled Visit or E for Early Termination Visit.
+- Confirm that when scrolling in the Visit Chart and in the Study Day Chart, the top x-axis stays in view at the top of the screen.
 - Confirm Charts should be rendered on separate tabs when chart_layout = 'tabbed'. (When the layout is tabbed, you'll also need to make sure "active_tab" setting is set to 'Visit Chart' or 'Study Day Chart')
 - Confirm Charts should be rendered on the same tab when chart_layout = 'side-by-side'. (When the layout is side-by-side, you'll also need to make sure "active_tab" setting is set to 'Charts' or 'Listing')
+- Confirm that when you click a mark in the Study Day Chart, you see the following:
+-- an annotation appears between the top x-axis and the chart that displays the selected visit name and the median study day of that visit.
+-- a vertical reference line appears corresponding to the median study day of that visit.
+-- the annotation and vertical reference line have tooltips that list the visit name, the median study day, summary statistics of the study day of that visit (n, min, median, max, mean, standard deviation), and an instruction detailing how to remove highlighting.
+-- all marks representing that visit are highlighted.
+-- horizontal reference lines appear connecting the visit marks to the vertical reference line.
+-- the horizontal reference lines have tooltips that list the number of days between that mark and the median reference study day, as well as an instruction detailing how to remove highlighting.
+-- any marks representing a different visit are faded.
+-- clicking the annotation, the vertical reference line, the horizontal reference lines, or any highlighted mark removes all highlighting.
