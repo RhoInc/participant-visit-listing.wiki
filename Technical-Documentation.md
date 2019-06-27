@@ -21,10 +21,14 @@
 - Specify a nonexistent filter variable in the Custom Filter Variables field. No filter representing that variable should appear and the webpage should render as expected.
  - Confirm when changing filters, if there is any loading time, the mouse cursor changes to the hourglass wait icon.
 
-**Tabs**
+**Tabs/Legends**
 - Confirm that clicking the _Charts_ tab hides the listing, displays the charts, removes the _Listing_ tab highlighting, and highlights the _Charts_ tab.
 - Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs, and the mouse cursor changes to the hourglass wait icon.
 - Confirm the three animated balls should disappear as soon as the view is updated
+- Confirm that a mark legend appears in the same container as the chart tabs.
+- Confirm when the Visit Chart is active, the legend displays rectangles corresponding to the visit statuses represented by that mark (i.e. solid rectangles represent Completed/Missed and rectangles with a dot in them represent Expected/Overdue).
+- Confirm when the Study Day Chart is active, the legend displays circles corresponding to the visit statuses represented by that mark.
+- Confirm when the Listing is active there is no legend displayed.
 
 
 **Listing**
@@ -36,7 +40,7 @@
 - Confirm the Site, ID and Status columns sort alphabetically and the remaining columns sort chronologically
 - Confirm a div appears above the table containing the text of the clicked column, an arrow indicating sort direction,    and an X.
 - Confirm clicking the `div` removes that column from the sort order.
-- Confirm hovering over visit column headers reveals a breakdown of visit status for that visit.
+- Confirm hovering over visit column headers reveals a breakdown of visit statuses for that visit.
 - Confirm hovering over any table body row displays a black border underneath that row.
 - Confirm hovering over a participant ID cell reveals a breakdown of visit status for that participant ID.
 - Confirm _each and every_ visit cell tooltip contains participant ID, visit, visit date, and visit status.
@@ -60,12 +64,15 @@
 - Confirm that when scrolling in the Visit Chart and in the Study Day Chart, the top x-axis stays in view at the top of the screen.
 - Confirm Charts should be rendered on separate tabs when chart_layout = 'tabbed'. (When the layout is tabbed, you'll also need to make sure "active_tab" setting is set to 'Visit Chart' or 'Study Day Chart')
 - Confirm Charts should be rendered on the same tab when chart_layout = 'side-by-side'. (When the layout is side-by-side, you'll also need to make sure "active_tab" setting is set to 'Charts' or 'Listing')
-* Confirm that when you click a mark in the Study Day Chart, you see the following:
-  * an annotation appears between the top x-axis and the chart that displays the selected visit name and the median study day of that visit.
-  * a vertical reference line appears corresponding to the median study day of that visit.
-  * the annotation and vertical reference line have tooltips that list the visit name, the median study day, summary statistics of the study day of that visit (n, min, median, max, mean, standard deviation), and an instruction detailing how to remove highlighting.
--- all marks representing that visit are highlighted.
--- horizontal reference lines appear connecting the visit marks to the vertical reference line.
--- the horizontal reference lines have tooltips that list the number of days between that mark and the median reference study day, as well as an instruction detailing how to remove highlighting.
--- any marks representing a different visit are faded.
--- clicking the annotation, the vertical reference line, the horizontal reference lines, or any highlighted mark removes all highlighting.
+- Confirm that when mousing over the Visit Chart, the x- and y-axis tick labels corresponding to the visit and participant of the cell underneath the mouse embolden.
+- Confirm that when mousing over the Study Day Chart, the y-axis tick label corresponding to the participant of the row underneath the mouse emboldens, and that an x-axis tick label appears corresponding to the study day of the x-position of the mouse.
+- Confirm that when you click a mark in the Study Day Chart, an annotation appears between the top x-axis and the chart that displays the selected visit name and the median study day of that visit.
+- Confirm that with the mark still clicked in Study Day Chart, a vertical reference line appears corresponding to the median study day of that visit.
+- Confirm that with the mark still clicked in Study Day Chart, the annotation and vertical reference line both have tooltips that list the visit name, the median study day, summary statistics of the study day of that visit (n, min, median, max, mean, standard deviation), and an instruction detailing how to remove highlighting.
+- Confirm that with the mark still clicked in Study Day Chart, all marks representing that visit are highlighted.
+- Confirm that with the mark still clicked in Study Day Chart, horizontal reference lines appear connecting the visit marks to the vertical reference line.
+- Confirm that with the mark still clicked in Study Day Chart, the horizontal reference lines have tooltips that list the number of days between that mark and the median reference study day, as well as an instruction detailing how to remove highlighting.
+- Confirm that with the mark still clicked in Study Day Chart, any marks representing a different visit are faded.
+- Confirm that with the mark still clicked in Study Day Chart, the reference line is redrawn at the same timepoint when a filter is changed. The reference day should not change when filters change, and the line should always be set to the height of the chart.
+- Confirm that with the mark still clicked in Study Day Chart, clicking the annotation, the vertical reference line, the horizontal reference lines, or any highlighted mark removes all highlighting.
+- Confirm that the X-axis tick label tooltips in visit chart match the column header tooltips in listing (i.e. they should display the visit and a breakdown of visit statuses at that visit).
