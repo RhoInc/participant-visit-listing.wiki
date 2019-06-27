@@ -61,9 +61,9 @@
 - Confirm Charts should be rendered on separate tabs when chart_layout = 'tabbed'. (When the layout is tabbed, you'll also need to make sure "active_tab" setting is set to 'Visit Chart' or 'Study Day Chart')
 - Confirm Charts should be rendered on the same tab when chart_layout = 'side-by-side'. (When the layout is side-by-side, you'll also need to make sure "active_tab" setting is set to 'Charts' or 'Listing')
 * Confirm that when you click a mark in the Study Day Chart, you see the following:
-** an annotation appears between the top x-axis and the chart that displays the selected visit name and the median study day of that visit.
-** a vertical reference line appears corresponding to the median study day of that visit.
--- the annotation and vertical reference line have tooltips that list the visit name, the median study day, summary statistics of the study day of that visit (n, min, median, max, mean, standard deviation), and an instruction detailing how to remove highlighting.
+  * an annotation appears between the top x-axis and the chart that displays the selected visit name and the median study day of that visit.
+  * a vertical reference line appears corresponding to the median study day of that visit.
+  * the annotation and vertical reference line have tooltips that list the visit name, the median study day, summary statistics of the study day of that visit (n, min, median, max, mean, standard deviation), and an instruction detailing how to remove highlighting.
 -- all marks representing that visit are highlighted.
 -- horizontal reference lines appear connecting the visit marks to the vertical reference line.
 -- the horizontal reference lines have tooltips that list the number of days between that mark and the median reference study day, as well as an instruction detailing how to remove highlighting.
