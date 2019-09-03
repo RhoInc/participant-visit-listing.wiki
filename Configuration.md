@@ -3,7 +3,7 @@ The most straightforward way to customize the Participant Visit Listing is by us
 In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the Participant Visit Listing to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
 # Renderer-specific settings
-The sections below describe each participant-visit-listing setting as of version 1.2.0.
+The sections below describe each participant-visit-listing setting as of version 1.5.0.
 
 ## settings.site_col
 `string`
@@ -35,9 +35,18 @@ name of variable that captures participant status
 ## settings.visit_col
 `string`
 
-name of variable that captures visit
+name of variable that captures visit name
 
 **default:** `"visit_name"`
+
+
+
+## settings.visit_abbreviation_col
+`string`
+
+name of variable that captures abbreviated visit name
+
+**default:** `"visit_abbreviation"`
 
 
 
@@ -125,9 +134,18 @@ this string will be converted to a regular expression that will identify visit s
 ## settings.visit_exclusion_pattern
 `string`
 
-this string will be converted to a regular expression that will identify non-scheduled visits, e.g. unscheduled, repeat, and early termination visits
+this string will be converted to a regular expression that will identify unscheduled visits, e.g. unscheduled, repeat, and early termination visits
 
 **default:** `"/unscheduled|early termination|repeat/i"`
+
+
+
+## settings.visit_overdue_pattern
+`string`
+
+this string will be converted to a regular expression that will identify overdue visits
+
+**default:** `"/overdue/i"`
 
 
 
@@ -149,12 +167,21 @@ value of variable that identifies visit statuses to exclude from visit status le
 
 
 
+## settings.chart_layout
+`string`
+
+layout of charts, either each in their own tab or side-by-side in a single tab
+
+**default:** `"tabbed"`
+
+
+
 ## settings.active_tab
 `string`
 
-name of tab, Listing or Charts, that is displayed initially
+name of tab that is displayed initially
 
-**default:** `"Listing"`
+**default:** `"Visit Chart"`
 
 
 
@@ -167,10 +194,28 @@ a strptime specification of time format directives, used to parse visit date
 
 
 
+## settings.abbreviate_visits
+`boolean`
+
+controls whether full or abbreviated visit names display in x-axis of visit chart and column headers of listing
+
+**default:** `true`
+
+
+
 ## settings.display_cell_text
 `boolean`
 
 controls the display of the listing, either as a heat map or as a listing
+
+**default:** `true`
+
+
+
+## settings.toggle_cell_text
+`boolean`
+
+controls the display of the listing cell text toggle
 
 **default:** `false`
 
@@ -214,30 +259,52 @@ space to the left of the chart canvas; if unspecified, imputed to fit y-axis
 ## settings.filter_cols
 `array`
 
-custom filter variables, in addition to site and participant status
+custom filter variables in addition to site, participant status, and number of overdue visits
+
+**default:** 
+```
+[
+  {
+    "value_col": "subset1",
+    "label": "Analysis Subset 1"
+  },
+  {
+    "value_col": "subset2",
+    "label": "Analysis Subset 2"
+  },
+  {
+    "value_col": "subset3",
+    "label": "Analysis Subset 3"
+  }
+]
+```
+
+### settings.filter_cols[].value_col
+`string`
+
+Name of Variable
 
 **default:** none
 
+### settings.filter_cols[].label
+`string`
 
+Description of Variable
 
-## settings.pagination
+**default:** none
+
+### settings.filter_cols[].multiple
 `boolean`
 
-disable pagination to view all participants at the same time
+Multiselect?
 
 **default:** `false`
 
 
 
-## settings.exports
-`array`
-
-default export formats are to .xlsx and .csv; if jsPDF is available export to .pdf will also be available
-
-**default:** none
 
 # Webcharts settings
-The objects below contain Webcharts settings for each display as of version 1.2.0 of the Participant Visit Listing.
+The objects below contain Webcharts settings for each display as of version 1.5.0 of the Participant Visit Listing.
 
 ## Listing
 ```
@@ -262,7 +329,8 @@ The objects below contain Webcharts settings for each display as of version 1.2.
         "label": "",
         "value_col": null,
         "range_band": 15,
-        "behavior": "flex"
+        "behavior": "flex",
+        "sort": "alphabetical-descending"
     },
     "marks": [
         {
@@ -279,7 +347,7 @@ The objects below contain Webcharts settings for each display as of version 1.2.
             "type": "circle",
             "per": null,
             "tooltip": null,
-            "radius": 3,
+            "radius": 4,
             "attributes": {
                 "fill-opacity": 1,
                 "fill": "white"
@@ -301,9 +369,12 @@ The objects below contain Webcharts settings for each display as of version 1.2.
         "label": "Visit Status",
         "order": null
     },
-    "gridlines": "y",
+    "gridlines": "xy",
     "padding": 0,
-    "scale_text": false
+    "scale_text": false,
+    "resizable": false,
+    "margin": {},
+    "transitions": false
 }
 ```
 
@@ -313,14 +384,16 @@ The objects below contain Webcharts settings for each display as of version 1.2.
     "x": {
         "type": "linear",
         "label": "Study Day",
-        "value_col": null
+        "value_col": null,
+        "format": "1d"
     },
     "y": {
         "type": "ordinal",
         "label": "",
         "value_col": null,
         "range_band": 15,
-        "behavior": "flex"
+        "behavior": "flex",
+        "sort": "alphabetical-descending"
     },
     "marks": [
         {
@@ -337,7 +410,7 @@ The objects below contain Webcharts settings for each display as of version 1.2.
             "type": "circle",
             "per": null,
             "tooltip": null,
-            "radius": 3,
+            "radius": 4,
             "attributes": {
                 "fill-opacity": 1,
                 "fill": "white"
@@ -374,8 +447,11 @@ The objects below contain Webcharts settings for each display as of version 1.2.
         "label": "Visit Status",
         "order": null
     },
-    "gridlines": "y",
+    "gridlines": "xy",
     "padding": 0,
-    "scale_text": false
+    "scale_text": false,
+    "resizable": false,
+    "margin": {},
+    "transitions": false
 }
 ```
