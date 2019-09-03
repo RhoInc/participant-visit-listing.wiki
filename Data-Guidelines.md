@@ -11,7 +11,8 @@ required and optional variables:
 |**site_col**|site_name|string|site|**Y**|
 |**id_col**|subjectnameoridentifier|string|participant ID|**Y**|
 |**id_status_col**|subject_status|string|participant status|**Y**|
-|**visit_col**|visit_name|string|visit|**Y**|
+|**visit_col**|visit_name|string|visit name|**Y**|
+|**visit_abbreviation_col**|visit_abbreviation|string|abbreviated visit name|**Y**|
 |**visit_order_col**|visit_number|string|sort order of visit||
 |**visit_date_col**|visit_date|string|date of visit|**Y**|
 |**visit_day_col**|visit_day|string|study day of visit|**Y**|
@@ -24,4 +25,3 @@ required and optional variables:
 |**filter_cols[0]**|subset1|array|Analysis Subset 1||
 |**filter_cols[1]**|subset2|array|Analysis Subset 2||
 |**filter_cols[2]**|subset3|array|Analysis Subset 3||
-|**filter_cols[3]**|overdue2|array|>1 Overdue Visits||
