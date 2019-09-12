@@ -59,7 +59,7 @@
 - Confirm that a scrollbar appears above the listing (might have to zoom in), and that scrolling the top scrollbar scrolls the bottom scrollbar and vice versa.
 - Verify the heat map feature in listing has been removed and only display text
 
-** Charts**
+**Charts**
 - Confirm the settings form in CAT should load controls for each setting.
 - Confirm a chart with participant on the y-axis and visit on the x-axis appears in the Visit Chart tab
 - Confirm that in the Visit Chart tab, you can set abbreviate_visits to true, and the x-axis labels show abbreviated display values. All tooltips should show the full visit name when you hover over the abbreviated labels or any cell in the chart.
