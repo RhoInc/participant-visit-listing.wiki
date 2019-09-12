@@ -19,7 +19,16 @@
 - Verify The # of Overdue Visits dropdown is present, and appears before the Analysis Subsetter filters
 - Confirm that the minimum option for # of Overdue Visits dropdown is 0. It can have more but at least 0 must be present.
 - Specify a nonexistent filter variable in the Custom Filter Variables field. No filter representing that variable should appear and the webpage should render as expected.
- - Confirm when changing filters, if there is any loading time, the mouse cursor changes to the hourglass wait icon.
+- Confirm when changing filters, if there is any loading time, the mouse cursor changes to the hourglass wait icon.
+- Verify that four options are visible in the Participant Status dropdown
+- Verify the reset button is present and working:
+  - Verify the reset button is disabled initially.
+  - Change one or more filter dropdowns.
+  - Verify the reset button becomes clickable.
+  - Verify the displays update as expected.
+  - Click the reset button.
+  - Verify the filter dropdowns reset.
+  - Verify the displays update as expected
 
 **Tabs/Legends**
 - Confirm that clicking the _Charts_ tab hides the listing, displays the charts, removes the _Listing_ tab highlighting, and highlights the _Charts_ tab.
@@ -29,7 +38,8 @@
 - Confirm when the Visit Chart is active, the legend displays rectangles corresponding to the visit statuses represented by that mark (i.e. solid rectangles represent Completed/Missed and rectangles with a dot in them represent Expected/Overdue).
 - Confirm when the Study Day Chart is active, the legend displays circles corresponding to the visit statuses represented by that mark.
 - Confirm when the Listing is active there is no legend displayed.
-
+- Download the visits data file and add additional statuses to the visit_status column, e.g. completador, expectadador, overduedeador, missedodor, etc. Really whatever you can think of.
+    - Upload the data file, render the chart with it, and verify that the statuses in the visit expectation legend are all delimited with forward slashes.
 
 **Listing**
 - Confirm when loading the listing, three animated balls appear underneath of the Listing tab
@@ -76,3 +86,7 @@
 - Confirm that with the mark still clicked in Study Day Chart, the reference line is redrawn at the same timepoint when a filter is changed. The reference day should not change when filters change, and the line should always be set to the height of the chart.
 - Confirm that with the mark still clicked in Study Day Chart, clicking the annotation, the vertical reference line, the horizontal reference lines, or any highlighted mark removes all highlighting.
 - Confirm that the X-axis tick label tooltips in visit chart match the column header tooltips in listing (i.e. they should display the visit and a breakdown of visit statuses at that visit).
+- Verify that points are not cut off on the edges of the chart canvas in the Study Day Chart.
+
+**Misc**
+- Verify that the filter_cols setting in the [Configuration wiki page](https://github.com/RhoInc/participant-visit-listing/wiki/Configuration) displays the default filters: Analysis Subsets 1, 2, and 3
