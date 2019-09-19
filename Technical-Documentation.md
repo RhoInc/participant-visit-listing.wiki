@@ -1,71 +1,67 @@
-Regression Tests
+## Regression Tests
 
-Legend
+**Legend**
 
-Confirm a legend appears in the top left labeled Visit Status with one legend item per visit status.
-Confirm visit statuses flagged in the data by the plot_exclude column do not appear in the visit status legend.
-Confirm the visit status legend info icons (ⓘ) have tooltips that match the contents of the visit_status_description column in the data.
-The info icon tooltips of expected/overdue visit statuses in the Visit Status legend should describe the visual appearance of expected/overdue visits in the charts
+* Confirm a legend appears in the top left labeled Visit Status with one legend item per visit status.
+* Confirm visit statuses flagged in the data by the plot_exclude column do not appear in the visit status legend.
+* Confirm the visit status legend info icons (ⓘ) have tooltips that match the contents of the visit_status_description column in the data.
+* The info icon tooltips of expected/overdue visit statuses in the Visit Status legend should describe the visual appearance of expected/overdue visits in the charts
+* Verify # of participants appears in the same place in both Charts and Listing. It should be in the right corner below the filter drop downs and above the charts/listing.
 
-    Verify # of participants appears in the same place in both Charts and Listing. It should be in the right corner below the filter drop downs and above the charts/listing.
+**Filters**
 
-Filters
+* Confirm the controls section contains Site, Participant Status, Analysis Subset 1, Analysis Subset 2, Analysis Subset 3, and # of Overdue Visits_ filters.
+* Confirm the Participant Status dropdown allows zero or more selections.
+* Confirm the Analysis Subset 2 subsets the set of visits presented in the listing and charts.
+* Confirm the listing and charts react as expected when filters change.
+* Verify that the # of Overdue Visits dropdown updates the subset of participants as expected. For example, set the dropdown to 2 and verify that those participants actually have two overdue visits (you may need to view the Study Day Chart/Schedule of Events by Study Day to confirm).
+* Verify the >1 Overdue Visits dropdown no longer appears
+* Verify The # of Overdue Visits dropdown is present, and appears before the Analysis Subsetter filters
+* Confirm that the minimum option for # of Overdue Visits dropdown is 0. It can have more but at least 0 must be present.
+* Specify a nonexistent filter variable in the Custom Filter Variables field. No filter representing that variable should appear and the webpage should render as expected.
+* Confirm when changing filters, if there is any loading time and you move the cursor, the mouse cursor changes to the spinning circle icon.
+* Verify that four options are visible in the Participant Status dropdown
+* Verify the reset button is present and working:
+  * Verify the reset button is disabled initially.
+  * Change one or more filter dropdowns.
+  * Verify the reset button becomes clickable.
+  * Verify the displays update as expected.
+  * Click the reset button.
+  * Verify the filter dropdowns reset.
+  * Verify the displays update as expected
 
-Confirm the controls section contains Site, Participant Status, Analysis Subset 1, Analysis Subset 2, Analysis Subset 3, and # of Overdue Visits_ filters.
-Confirm the Participant Status dropdown allows zero or more selections.
-Confirm the Analysis Subset 2 subsets the set of visits presented in the listing and charts.
-Confirm the listing and charts react as expected when filters change.
-Verify that the # of Overdue Visits dropdown updates the subset of participants as expected. For example, set the dropdown to 2 and verify that those participants actually have two overdue visits (you may need to view the Study Day Chart/Schedule of Events by Study Day to confirm).
-Verify the >1 Overdue Visits dropdown no longer appears
-Verify The # of Overdue Visits dropdown is present, and appears before the Analysis Subsetter filters
-Confirm that the minimum option for # of Overdue Visits dropdown is 0. It can have more but at least 0 must be present.
-Specify a nonexistent filter variable in the Custom Filter Variables field. No filter representing that variable should appear and the webpage should render as expected.
-Confirm when changing filters, if there is any loading time and you move the cursor, the mouse cursor changes to the spinning circle icon.
-Verify that four options are visible in the Participant Status dropdown
-Verify the reset button is present and working:
+**Tabs/Legends**
 
-    Verify the reset button is disabled initially.
-        Change one or more filter dropdowns.
-        Verify the reset button becomes clickable.
-        Verify the displays update as expected.
-        Click the reset button.
-        Verify the filter dropdowns reset.
-        Verify the displays update as expected
+* In CAT under the settings options, switch Chart layout to side by side and render the the chart. Confirm that clicking the Charts tab hides the listing, displays the charts, removes the Listing tab highlighting, and highlights the Charts tab.
+* Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs, and the mouse cursor changes to the spinning circle icon.
+* Confirm the three animated balls should disappear as soon as the view is updated
+* Confirm that a mark legend appears in the same container as the chart tabs.
+* Confirm when the Visit Chart is active, the legend displays rectangles corresponding to the visit statuses represented by that mark (i.e. solid rectangles represent Completed/Missed and rectangles with a dot in them represent Expected/Overdue).
+* Confirm when the Study Day Chart is active, the legend displays circles corresponding to the visit statuses represented by that mark.
+* Confirm when the Listing is active there is no legend displayed.
+* Download the visits data file and add additional statuses to the visit_status column, e.g. completador, expectadador, overduedeador, missedodor, etc. Really whatever you can think of.
+* Upload the data file, render the chart with it, and verify that the statuses in the visit expectation legend are all delimited with forward slashes.
 
-Tabs/Legends
+**Listing**
 
-In CAT under the settings options, switch Chart layout to side by side and render the the chart. Confirm that clicking the Charts tab hides the listing, displays the charts, removes the Listing tab highlighting, and highlights the Charts tab.
-Confirm that depending on which tab the user is on, the corresponding three animated balls should appear when the user changes any controls or switches tabs, and the mouse cursor changes to the spinning circle icon.
-Confirm the three animated balls should disappear as soon as the view is updated
-Confirm that a mark legend appears in the same container as the chart tabs.
-Confirm when the Visit Chart is active, the legend displays rectangles corresponding to the visit statuses represented by that mark (i.e. solid rectangles represent Completed/Missed and rectangles with a dot in them represent Expected/Overdue).
-Confirm when the Study Day Chart is active, the legend displays circles corresponding to the visit statuses represented by that mark.
-Confirm when the Listing is active there is no legend displayed.
-Download the visits data file and add additional statuses to the visit_status column, e.g. completador, expectadador, overduedeador, missedodor, etc. Really whatever you can think of.
+* Confirm when loading the listing, three animated balls appear underneath of the Listing tab
+* Confirm when loading the charts, three animated balls appear underneath of the Charts tab
+* Confirm that a checkbox labeled "Display visit dates" displays in the top left of the listing container.
+* Confirm that when Display visit dates is unchecked, any past visits shown in the listing display the visit status. (Completed, Missed, etc.) and any future visits display the visit date.
+* Confirm that when Display visit dates is checked, all visits display the visit date.
+* Confirm the Site, ID and Status columns sort alphabetically and the remaining columns sort chronologically
+* Confirm a div appears above the table containing the text of the clicked column, an arrow indicating sort direction, and an X.
+* Confirm clicking the div removes that column from the sort order.
+* Confirm hovering over visit column headers reveals a breakdown of visit statuses for that visit.
+* Confirm hovering over any table body row displays a black border underneath that row.
+* Confirm hovering over a participant ID cell reveals a breakdown of visit status for that participant ID.
+* Confirm each and every visit cell tooltip contains participant ID, visit, visit date, and visit status.
+* Confirm one or more export buttons appear at the bottom of the chart: CSV; XLSX if one of the xlsx or xlsx-style libraries is loaded; and PDF if the jspdf and jspdf-autotable libraries are loaded (PDF is still experimental, ignore this for now, per Spencer).
+* Confirm upon clicking an export button a file of the selected format downloads and contains a table with the same structure as the listing.
+* Confirm that a scrollbar appears above the listing (might have to zoom in), and that scrolling the top scrollbar scrolls the bottom scrollbar and vice versa.
+* Verify the heat map feature in listing has been removed and only display text
 
-    Upload the data file, render the chart with it, and verify that the statuses in the visit expectation legend are all delimited with forward slashes.
-
-Listing
-
-Confirm when loading the listing, three animated balls appear underneath of the Listing tab
-Confirm when loading the charts, three animated balls appear underneath of the Charts tab
-Confirm that a checkbox labeled "Display visit dates" displays in the top left of the listing container.
-Confirm that when Display visit dates is unchecked, any past visits shown in the listing display the visit status. (Completed, Missed, etc.) and any future visits display the visit date.
-Confirm that when Display visit dates is checked, all visits display the visit date.
-Confirm the Site, ID and Status columns sort alphabetically and the remaining columns sort chronologically
-Confirm a div appears above the table containing the text of the clicked column, an arrow indicating sort direction, and an X.
-Confirm clicking the div removes that column from the sort order.
-Confirm hovering over visit column headers reveals a breakdown of visit statuses for that visit.
-Confirm hovering over any table body row displays a black border underneath that row.
-Confirm hovering over a participant ID cell reveals a breakdown of visit status for that participant ID.
-Confirm each and every visit cell tooltip contains participant ID, visit, visit date, and visit status.
-Confirm one or more export buttons appear at the bottom of the chart: CSV; XLSX if one of the xlsx or xlsx-style libraries is loaded; and PDF if the jspdf and jspdf-autotable libraries are loaded (PDF is still experimental, ignore this for now, per Spencer).
-Confirm upon clicking an export button a file of the selected format downloads and contains a table with the same structure as the listing.
-Confirm that a scrollbar appears above the listing (might have to zoom in), and that scrolling the top scrollbar scrolls the bottom scrollbar and vice versa.
-
-    Verify the heat map feature in listing has been removed and only display text
-
-Charts
+**Charts**
 
 * Confirm the settings form in CAT should load controls for each setting.
 * Confirm a chart with participant on the y-axis and visit on the x-axis appears in the Visit Chart tab
